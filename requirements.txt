@@ -2,5 +2,8 @@ google-auth
 google-auth-oauthlib
 google-auth-httplib2
 google-api-python-client
-ollama
+groq
+python-telegram-bot
+apscheduler
+python-dotenv
 pypdf

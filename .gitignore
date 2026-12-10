@@ -6,3 +6,5 @@ token.json
 *.db
 University_Hub/
 downloads/
+.env
+tokens/.vscode/ 
