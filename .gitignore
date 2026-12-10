@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+credentials.json
+token.json
+*.db
+University_Hub/
