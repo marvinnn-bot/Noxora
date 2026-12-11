@@ -14,3 +14,7 @@ def chat_completion(messages: list, tools: list = None, json_mode: bool = False)
         kwargs["response_format"] = {"type": "json_object"}
     response = client.chat.completions.create(**kwargs)
     return response.choices[0].message
+
+def ask_llm(prompt: str) -> str:
+    msg = chat_completion([{"role": "user", "content": prompt}])
+    return msg.content or ""
